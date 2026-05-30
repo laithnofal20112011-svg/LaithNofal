@@ -1,0 +1,6 @@
+{
+  "name": "Smart POS",
+  "description": "A high-fidelity bilingual (Arabic/English) Point of Sale system supporting invoices, inventory control, bluetooth receipt generation, and comprehensive business reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
